@@ -1,0 +1,14 @@
+C:\Users\moore\RunnerTracker\bin\Debug\net9.0\RunnerTracker.exe
+C:\Users\moore\RunnerTracker\bin\Debug\net9.0\RunnerTracker.deps.json
+C:\Users\moore\RunnerTracker\bin\Debug\net9.0\RunnerTracker.runtimeconfig.json
+C:\Users\moore\RunnerTracker\bin\Debug\net9.0\RunnerTracker.dll
+C:\Users\moore\RunnerTracker\bin\Debug\net9.0\RunnerTracker.pdb
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\RunnerTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\RunnerTracker.AssemblyInfoInputs.cache
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\RunnerTracker.AssemblyInfo.cs
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\RunnerTracker.csproj.CoreCompileInputs.cache
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\RunnerTracker.dll
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\refint\RunnerTracker.dll
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\RunnerTracker.pdb
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\RunnerTracker.genruntimeconfig.cache
+C:\Users\moore\RunnerTracker\obj\Debug\net9.0\ref\RunnerTracker.dll
